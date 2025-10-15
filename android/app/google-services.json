@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1083750960639",
+    "project_id": "rablotask2",
+    "storage_bucket": "rablotask2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1083750960639:android:4929783f5ff2b4fa9debca",
+        "android_client_info": {
+          "package_name": "com.example.rablo_t1_t2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7hv9QCimVevMwg2yzP4u3ZnitWHzWMa0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
